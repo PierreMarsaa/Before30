@@ -91,7 +91,7 @@ function buildRows() {
                 `<span class="row-name">${gName(g).toUpperCase()}</span>`;
             row.addEventListener('click', () => {
                 selIdx = i;
-                virtualIdx = N + i; // middle copy
+                virtualIdx = copy * N + i; // the clicked row itself; snapToMiddle() recenters after
                 updateWheel(true);
                 showDetail();
             });

@@ -56,14 +56,10 @@ const GOALS = [
       en: { name:"Visit Japan",    desc:"Travel to Japan. Tokyo, mangas, temples, food, everything." },
       fr: { name:"Aller au Japon",  desc:"Voyager au Japon. Tokyo, mangas, les temples, la bouffe, tout." } },
 
-    { category:"sport",    pokemonId:59,   difficulty:"★★★★☆", caught:false,
-      en: { name:"Run a marathon",       desc:"Complete a full 42km marathon." },
-      fr: { name:"Courir un marathon",   desc:"Terminer un marathon complet de 42km." } },
-
     { category:"creative", pokemonId:571,  difficulty:"★★★★☆", caught:false,
-      progress: { current:0, total:1000000, unit:"downloads" },
-      en: { name:"Make a game",      desc:"Create a fun video game. A game that people genuinly enjoy playing. Let's reach 100k dl with it!" },
-      fr: { name:"Créer un jeu",      desc:"Créer un jeu vidéo amusant. Un jeu que les gens apprécient vraiment. Et atteindre 100k téléchargements avec !" } },
+      progress: { current:0, total:100000, unit:"downloads" },
+      en: { name:"Make games",      desc:"Create fun video games. Games that people genuinely enjoy playing. Let's reach 100k dl with them!" },
+      fr: { name:"Créer des jeux",      desc:"Créer des jeux vidéo amusants. Des jeux que les gens apprécient vraiment. Et atteindre 100k téléchargements avec !" } },
 
     { category:"mind",     pokemonId:272,  difficulty:"★★★★☆", caught:false,
       en: { name:"Spanish",         desc:"Reach conversational fluency in Spanish." },
@@ -101,7 +97,7 @@ const GOALS = [
       en: { name:"Skydive",      desc:"Jump out of a plane alone. Once is enough." },
       fr: { name:"Saut en parachute",    desc:"Sauter seul d'un avion. Juste une fois." } },
 
-    { category:"sport",    pokemonId:68,   difficulty:"★★★☆☆", caught:false,
+    { category:"sport",    pokemonId:68,   difficulty:"★★★★★", caught:false,
       progress: { current:50, total:100, unit:"kg" },
       en: { name:"100kg bench",       desc:"100kg * 10 reps bench press." },
       fr: { name:"100kg DC",   desc:"100kg * 10 réps au développé couché." } },
@@ -114,9 +110,9 @@ const GOALS = [
       en: { name:"Rubik's cube sub 1m",      desc:"Solve a Rubik's cube in under 1 minute." },
       fr: { name:"Rubik's cube en moins d'1m",    desc:"Résoudre un Rubik's cube en moins d'1 minute." } },
 
-    { category:"sport",    pokemonId:382,  difficulty:"★★☆☆☆", caught:false,
-      en: { name:"Scuba diving",      desc:"Get a scuba diving certification." },
-      fr: { name:"Diplôme plongée",    desc:"Obtenir un diplôme de plongée sous-marine." } },
+    { category:"sport",    pokemonId:419,  difficulty:"★★★☆☆", caught:false,
+      en: { name:"Get good at surfing",      desc:"Catch green waves on my own, and turn both left and right on them." },
+      fr: { name:"Être bon en surf",    desc:"Prendre des vagues vertes tout seul, et savoir tourner à gauche comme à droite." } },
 
     { category:"personal", pokemonId:534,  difficulty:"★★★★☆", caught:false,
       en: { name:"House flipping",     desc:"Learn the basics of electricity, plumbing, etc.. Then renovate a house." },
@@ -146,12 +142,6 @@ const GOALS = [
       en: { name:"Poker tournament",      desc:"Win a poker tournament." },
       fr: { name:"Tournoi de poker",    desc:"Gagner un tournoi de poker." } },
 
-    { category:"career",   pokemonId:52,   difficulty:"★★★★★", caught:false,
-      progress: { current:15000, total:1000000, unit:"€" },
-      started: "2026-01-01",
-      en: { name:"Make 1M €",      desc:"Make 1 million euros thanks to all my different projects." },
-      fr: { name:"Faire 1M €",      desc:"Faire 1 million d'euros grâce à tous mes différents projets." } },
-
     { category:"sport",    pokemonId:100,  difficulty:"★★★★☆", caught:false,
       en: { name:"1 Dunk",    desc:"I just want to dunk once, on the normal height basketball hoop." },
       fr: { name:"Faire 1 Dunk",  desc:"Je veux réussir un dunk, juste un, sur un panier normal." } },
@@ -165,16 +155,24 @@ const GOALS = [
       en: { name:"Muscle up",    desc:"Be able to perform a muscle up." },
       fr: { name:"Muscle up",  desc:"Être capable de réaliser un muscle up." } },
 
-    { category:"personal", pokemonId:925,  difficulty:"★★★☆☆", caught:false,
-      en: { name:"Trip for parents",      desc:"A full trip for my parents, 100% paid by me." },
-      fr: { name:"Voyage pour les parents",    desc:"Un vrai voyage pour les parents, payé à 100% par moi." } },
+    { category:"personal", pokemonId:815,  difficulty:"★★★★☆", caught:false,
+      en: { name:"Juggle 5 balls",      desc:"Juggle 5 balls for 30 seconds without dropping any." },
+      fr: { name:"Jongler à 5 balles",    desc:"Jongler avec 5 balles pendant 30 secondes sans en faire tomber." } },
 
-    { category:"unknown",  pokemonId:132,  difficulty:"☆☆☆☆☆", caught:false,
-      en: { name:"???",      desc:"Empty slot. A new quest will appear here soon..." },
-      fr: { name:"???",    desc:"Emplacement libre. Une nouvelle quête apparaîtra ici bientôt..." } },
+    { category:"travel",   pokemonId:245,  difficulty:"★★★☆☆", caught:false,
+      en: { name:"Solo trip for 1 month",      desc:"Travel alone for a full month, with just a backpack." },
+      fr: { name:"1 mois de voyage solo",    desc:"Voyager seul pendant un mois entier, avec juste un sac à dos." } },
 
-    { category:"unknown",  pokemonId:132,  difficulty:"☆☆☆☆☆", caught:false,
-      en: { name:"???",      desc:"Empty slot. A new quest will appear here soon..." },
-      fr: { name:"???",    desc:"Emplacement libre. Une nouvelle quête apparaîtra ici bientôt..." } },
+    { category:"sport",    pokemonId:55,   difficulty:"★★★★☆", caught:false,
+      en: { name:"Swim 4km",       desc:"Swim 4 kilometers without stopping." },
+      fr: { name:"Nager 4km",   desc:"Nager 4 kilomètres sans m'arrêter." } },
+
+    { category:"sport",    pokemonId:967,  difficulty:"★★★★☆", caught:false,
+      en: { name:"Bike 180km",       desc:"Ride 180 kilometers at an average speed of 30 km/h." },
+      fr: { name:"180km de vélo",   desc:"Rouler 180 kilomètres à 30 km/h de moyenne." } },
+
+    { category:"sport",    pokemonId:59,   difficulty:"★★★★☆", caught:false,
+      en: { name:"Run a marathon",       desc:"Complete a full 42km marathon." },
+      fr: { name:"Courir un marathon",   desc:"Terminer un marathon complet de 42km." } },
 
 ];
